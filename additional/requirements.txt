@@ -1,0 +1,4 @@
+# DP, Greedy, dan uji.py tidak memerlukan library tambahan.
+# Hanya untuk pembanding ILP di benchmark.py dan bench30.py:
+numpy==2.5.3
+scipy==1.18.1
